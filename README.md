@@ -104,10 +104,10 @@ HP dan komputer perlu terhubung ke internet, karena data cuaca diambil langsung 
 ## Tampilan Aplikasi (Bukti Screenshot)
 
 ### 1. Android studio
-![Cuaca awal](screenshots/awal.png)
+![Cuaca awal](screenshots/awal.png.jpeg)
 
 ### 2. Apk yang sudah di download
-![Pencarian kota](screenshots/tampilan.png)
+![Pencarian kota](screenshots/tampilan.png.jpeg)
 
 ## Pengembangan Lanjutan (Saran)
 
