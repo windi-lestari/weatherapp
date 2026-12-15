@@ -2,6 +2,9 @@
 
 Aplikasi mobile untuk melihat cuaca terkini suatu kota. Dibuat dengan React Native (Expo), TypeScript, dan data dari Open-Meteo API yang gratis dan tidak memerlukan API key.
 
+**Nama**:Windi Lestari
+**npm**:41155050240019
+
 ## Deskripsi
 
 Pengguna memasukkan nama kota, lalu aplikasi mencari koordinat kota tersebut (Geocoding API) dan mengambil data cuaca terkini berdasarkan koordinatnya (Forecast API). Hasilnya ditampilkan dalam kartu berisi nama kota, ikon cuaca, suhu, deskripsi cuaca, dan kecepatan angin.
